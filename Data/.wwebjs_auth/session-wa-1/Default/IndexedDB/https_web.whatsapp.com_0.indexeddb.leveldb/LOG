@@ -1,0 +1,42 @@
+2026/12/26-05:50:08.585 1efc Recovering log #1071
+2026/12/26-05:50:08.713 1efc Level-0 table #1089: started
+2026/12/26-05:50:08.779 1efc Level-0 table #1089: 919013 bytes OK
+2026/12/26-05:50:08.806 1efc Delete type=0 #1071
+2026/12/26-05:50:08.806 1efc Delete type=3 #1069
+2026/12/26-05:50:09.610 1efc Compacting 1@0 + 0@1 files
+2026/12/26-05:50:09.691 1efc Generated table #1091@0: 18729 keys, 338584 bytes
+2026/12/26-05:50:09.694 1efc Generated table #1092@0: 24 keys, 1279 bytes
+2026/12/26-05:50:09.694 1efc Compacted 1@0 + 0@1 files => 339863 bytes
+2026/12/26-05:50:09.695 1efc compacted to: files[ 0 2 23 0 0 0 0 ]
+2026/12/26-05:50:09.696 1efc Delete type=2 #1089
+2026/12/26-05:50:10.059 1efc Compacting 1@1 + 9@2 files
+2026/12/26-05:50:10.332 1efc Generated table #1093@1: 53406 keys, 2197209 bytes
+2026/12/26-05:50:10.559 1efc Generated table #1094@1: 47193 keys, 2238754 bytes
+2026/12/26-05:50:10.735 1efc Generated table #1095@1: 29891 keys, 2183846 bytes
+2026/12/26-05:50:10.803 1efc Generated table #1096@1: 1544 keys, 2142396 bytes
+2026/12/26-05:50:10.959 1efc Generated table #1097@1: 2003 keys, 2146271 bytes
+2026/12/26-05:50:11.084 1efc Generated table #1098@1: 2280 keys, 2150537 bytes
+2026/12/26-05:50:11.237 1efc Generated table #1099@1: 12627 keys, 2177646 bytes
+2026/12/26-05:50:11.562 1efc Generated table #1100@1: 26919 keys, 2269059 bytes
+2026/12/26-05:50:11.767 1efc Generated table #1101@1: 23257 keys, 2037792 bytes
+2026/12/26-05:50:11.767 1efc Compacted 1@1 + 9@2 files => 19543510 bytes
+2026/12/26-05:50:11.769 1efc compacted to: files[ 0 1 23 0 0 0 0 ]
+2026/12/26-05:50:11.771 1efc Delete type=2 #1072
+2026/12/26-05:50:11.771 1efc Delete type=2 #1073
+2026/12/26-05:50:11.771 1efc Delete type=2 #1074
+2026/12/26-05:50:11.771 1efc Delete type=2 #1075
+2026/12/26-05:50:11.771 1efc Delete type=2 #1076
+2026/12/26-05:50:11.771 1efc Delete type=2 #1077
+2026/12/26-05:50:11.771 1efc Delete type=2 #1078
+2026/12/26-05:50:11.771 1efc Delete type=2 #1079
+2026/12/26-05:50:11.771 1efc Delete type=2 #1080
+2026/12/26-05:50:11.771 1efc Delete type=2 #1091
+2026/12/26-05:50:18.271 1efc Compacting 1@1 + 1@2 files
+2026/12/26-05:50:18.539 1efc Generated table #1102@1: 49002 keys, 2036714 bytes
+2026/12/26-05:50:18.539 1efc Compacted 1@1 + 1@2 files => 2036714 bytes
+2026/12/26-05:50:18.540 1efc compacted to: files[ 0 0 23 0 0 0 0 ]
+2026/12/26-05:56:28.176 64dc Level-0 table #1104: started
+2026/12/26-05:56:28.202 64dc Level-0 table #1104: 1116825 bytes OK
+2026/12/26-05:56:28.204 64dc Delete type=2 #1087
+2026/12/26-05:56:28.204 64dc Delete type=0 #1090
+2026/12/26-05:56:28.204 64dc Delete type=2 #1092

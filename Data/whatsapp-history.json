@@ -1,0 +1,27 @@
+{
+  "919408354563": {
+    "status": "sent",
+    "sentFrom": "+919408354563",
+    "sentFromName": "tej chanchad",
+    "batchFolder": "20261226-040912-c335cf",
+    "filename": "919408354563_tej.pdf",
+    "sentAt": "2026-12-26T08:30:24.065Z"
+  },
+  "918140411403": {
+    "status": "sent",
+    "sentFrom": "+919274928869",
+    "sentFromName": "Sahil",
+    "batchFolder": "20261226-040912-c335cf",
+    "filename": "918140411403_Raaj.pdf",
+    "sentAt": "2026-12-26T08:33:41.866Z"
+  },
+  "919825456531": {
+    "status": "sent",
+    "sentFrom": "+919408354563",
+    "sentFromName": "tej chanchad",
+    "accountId": "wa-1",
+    "batchFolder": "20261226-045626-a623f3",
+    "filename": "Maheshbhai_Ramjibhai_Sorathiya.pdf",
+    "sentAt": "2026-12-26T09:06:09.327Z"
+  }
+}

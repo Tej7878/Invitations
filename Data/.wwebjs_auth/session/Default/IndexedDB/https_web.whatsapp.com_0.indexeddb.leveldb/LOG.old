@@ -1,0 +1,116 @@
+2026/12/26-04:56:52.367 b050 Recovering log #514
+2026/12/26-04:56:52.475 b050 Level-0 table #522: started
+2026/12/26-04:56:52.523 b050 Level-0 table #522: 497367 bytes OK
+2026/12/26-04:56:52.547 b050 Delete type=0 #514
+2026/12/26-04:56:52.547 b050 Delete type=3 #2
+2026/12/26-04:56:53.754 b050 Compacting 1@0 + 1@1 files
+2026/12/26-04:56:53.808 b050 Generated table #524@0: 31808 keys, 519603 bytes
+2026/12/26-04:56:53.827 b050 Generated table #525@0: 9549 keys, 236341 bytes
+2026/12/26-04:56:53.827 b050 Compacted 1@0 + 1@1 files => 755944 bytes
+2026/12/26-04:56:53.828 b050 compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/12/26-04:56:53.829 b050 Delete type=2 #516
+2026/12/26-04:56:53.829 b050 Delete type=2 #522
+2026/12/26-04:56:54.532 b050 Compacting 1@1 + 4@2 files
+2026/12/26-04:56:54.654 b050 Generated table #526@1: 69760 keys, 2219660 bytes
+2026/12/26-04:56:54.768 b050 Generated table #527@1: 36126 keys, 2208526 bytes
+2026/12/26-04:56:54.897 b050 Generated table #528@1: 63790 keys, 2230413 bytes
+2026/12/26-04:56:54.941 b050 Generated table #529@1: 18080 keys, 740374 bytes
+2026/12/26-04:56:54.941 b050 Compacted 1@1 + 4@2 files => 7398973 bytes
+2026/12/26-04:56:54.942 b050 compacted to: files[ 0 1 16 0 0 0 0 ]
+2026/12/26-04:57:04.690 b050 Compacting 1@1 + 3@2 files
+2026/12/26-04:57:04.793 b050 Generated table #530@1: 12990 keys, 2148318 bytes
+2026/12/26-04:57:04.960 b050 Generated table #531@1: 94750 keys, 2244272 bytes
+2026/12/26-04:57:05.111 b050 Generated table #532@1: 92356 keys, 2241509 bytes
+2026/12/26-04:57:05.116 b050 Generated table #533@1: 1209 keys, 59071 bytes
+2026/12/26-04:57:05.116 b050 Compacted 1@1 + 3@2 files => 6693170 bytes
+2026/12/26-04:57:05.117 b050 compacted to: files[ 0 0 17 0 0 0 0 ]
+2026/12/26-04:57:05.118 b050 Delete type=2 #506
+2026/12/26-04:57:05.118 b050 Delete type=2 #507
+2026/12/26-04:57:05.118 b050 Delete type=2 #508
+2026/12/26-04:57:05.118 b050 Delete type=2 #509
+2026/12/26-04:57:05.118 b050 Delete type=2 #524
+2026/12/26-04:57:07.170 b050 Level-0 table #535: started
+2026/12/26-04:57:07.206 b050 Level-0 table #535: 1136737 bytes OK
+2026/12/26-04:57:07.209 b050 Delete type=2 #518
+2026/12/26-04:57:07.209 b050 Delete type=2 #519
+2026/12/26-04:57:07.209 b050 Delete type=2 #520
+2026/12/26-04:57:07.209 b050 Delete type=0 #523
+2026/12/26-04:57:07.209 b050 Delete type=2 #525
+2026/12/26-04:57:07.221 b050 Compacting 1@0 + 0@1 files
+2026/12/26-04:57:07.256 b050 Generated table #536@0: 18805 keys, 339271 bytes
+2026/12/26-04:57:07.277 b050 Generated table #537@0: 11130 keys, 326430 bytes
+2026/12/26-04:57:07.277 b050 Compacted 1@0 + 0@1 files => 665701 bytes
+2026/12/26-04:57:07.278 b050 compacted to: files[ 0 2 17 0 0 0 0 ]
+2026/12/26-04:57:07.279 b050 Delete type=2 #535
+2026/12/26-04:57:07.282 b050 Compacting 1@1 + 6@2 files
+2026/12/26-04:57:07.396 b050 Generated table #538@1: 28117 keys, 2213405 bytes
+2026/12/26-04:57:07.447 b050 Generated table #539@1: 8177 keys, 2142857 bytes
+2026/12/26-04:57:07.563 b050 Generated table #540@1: 96893 keys, 2248569 bytes
+2026/12/26-04:57:07.679 b050 Generated table #541@1: 95027 keys, 2244594 bytes
+2026/12/26-04:57:07.706 b050 Generated table #542@1: 12718 keys, 421126 bytes
+2026/12/26-04:57:07.706 b050 Compacted 1@1 + 6@2 files => 9270551 bytes
+2026/12/26-04:57:07.707 b050 compacted to: files[ 0 1 16 0 0 0 0 ]
+2026/12/26-04:57:07.708 b050 Delete type=2 #351
+2026/12/26-04:57:07.708 b050 Delete type=2 #510
+2026/12/26-04:57:07.708 b050 Delete type=2 #530
+2026/12/26-04:57:07.708 b050 Delete type=2 #531
+2026/12/26-04:57:07.708 b050 Delete type=2 #532
+2026/12/26-04:57:07.708 b050 Delete type=2 #533
+2026/12/26-04:57:07.708 b050 Delete type=2 #537
+2026/12/26-04:57:10.943 9d20 Compacting 1@1 + 4@2 files
+2026/12/26-04:57:11.062 9d20 Generated table #543@1: 66094 keys, 2215373 bytes
+2026/12/26-04:57:11.159 9d20 Generated table #544@1: 39056 keys, 2211911 bytes
+2026/12/26-04:57:11.327 9d20 Generated table #545@1: 62823 keys, 2229372 bytes
+2026/12/26-04:57:11.377 9d20 Generated table #546@1: 20221 keys, 858948 bytes
+2026/12/26-04:57:11.377 9d20 Compacted 1@1 + 4@2 files => 7515604 bytes
+2026/12/26-04:57:11.378 9d20 compacted to: files[ 0 0 16 0 0 0 0 ]
+2026/12/26-04:57:11.378 9d20 Delete type=2 #526
+2026/12/26-04:57:11.379 9d20 Delete type=2 #527
+2026/12/26-04:57:11.379 9d20 Delete type=2 #528
+2026/12/26-04:57:11.379 9d20 Delete type=2 #529
+2026/12/26-04:57:11.379 9d20 Delete type=2 #536
+2026/12/26-04:57:12.072 9d20 Level-0 table #548: started
+2026/12/26-04:57:12.108 9d20 Level-0 table #548: 1062318 bytes OK
+2026/12/26-04:57:12.110 9d20 Delete type=0 #534
+2026/12/26-04:57:13.091 4efc Compacting 1@0 + 0@1 files
+2026/12/26-04:57:13.117 4efc Generated table #549@0: 20538 keys, 169267 bytes
+2026/12/26-04:57:13.144 4efc Generated table #550@0: 20094 keys, 517075 bytes
+2026/12/26-04:57:13.144 4efc Compacted 1@0 + 0@1 files => 686342 bytes
+2026/12/26-04:57:13.145 4efc compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/12/26-04:57:13.146 4efc Delete type=2 #548
+2026/12/26-04:57:14.125 4efc Compacting 1@1 + 4@2 files
+2026/12/26-04:57:14.174 4efc Generated table #551@1: 8111 keys, 2143786 bytes
+2026/12/26-04:57:14.276 4efc Generated table #552@1: 91374 keys, 2241310 bytes
+2026/12/26-04:57:14.380 4efc Generated table #553@1: 96233 keys, 2246708 bytes
+2026/12/26-04:57:14.423 4efc Generated table #554@1: 37189 keys, 984311 bytes
+2026/12/26-04:57:14.423 4efc Compacted 1@1 + 4@2 files => 7616115 bytes
+2026/12/26-04:57:14.424 4efc compacted to: files[ 0 1 16 0 0 0 0 ]
+2026/12/26-04:57:14.424 4efc Delete type=2 #539
+2026/12/26-04:57:14.424 4efc Delete type=2 #540
+2026/12/26-04:57:14.424 4efc Delete type=2 #541
+2026/12/26-04:57:14.424 4efc Delete type=2 #542
+2026/12/26-04:57:14.424 4efc Delete type=2 #550
+2026/12/26-04:57:34.124 4efc Level-0 table #556: started
+2026/12/26-04:57:34.168 4efc Level-0 table #556: 1080658 bytes OK
+2026/12/26-04:57:34.170 4efc Delete type=0 #547
+2026/12/26-04:57:35.152 4efc Compacting 1@0 + 1@1 files
+2026/12/26-04:57:35.193 4efc Generated table #557@0: 41010 keys, 336957 bytes
+2026/12/26-04:57:35.217 4efc Generated table #558@0: 19225 keys, 519362 bytes
+2026/12/26-04:57:35.217 4efc Compacted 1@0 + 1@1 files => 856319 bytes
+2026/12/26-04:57:35.218 4efc compacted to: files[ 0 2 16 0 0 0 0 ]
+2026/12/26-04:57:35.218 4efc Delete type=2 #549
+2026/12/26-04:57:35.218 4efc Delete type=2 #556
+2026/12/26-04:57:36.201 4efc Compacting 1@1 + 5@2 files
+2026/12/26-04:57:36.278 4efc Generated table #559@1: 28119 keys, 2213519 bytes
+2026/12/26-04:57:36.322 4efc Generated table #560@1: 8111 keys, 2143786 bytes
+2026/12/26-04:57:36.412 4efc Generated table #561@1: 85187 keys, 2230830 bytes
+2026/12/26-04:57:36.512 4efc Generated table #562@1: 97329 keys, 2247960 bytes
+2026/12/26-04:57:36.576 4efc Generated table #563@1: 61501 keys, 1543958 bytes
+2026/12/26-04:57:36.576 4efc Compacted 1@1 + 5@2 files => 10380053 bytes
+2026/12/26-04:57:36.577 4efc compacted to: files[ 0 1 16 0 0 0 0 ]
+2026/12/26-04:57:36.577 4efc Delete type=2 #538
+2026/12/26-04:57:36.577 4efc Delete type=2 #551
+2026/12/26-04:57:36.577 4efc Delete type=2 #552
+2026/12/26-04:57:36.577 4efc Delete type=2 #553
+2026/12/26-04:57:36.578 4efc Delete type=2 #554
+2026/12/26-04:57:36.578 4efc Delete type=2 #558

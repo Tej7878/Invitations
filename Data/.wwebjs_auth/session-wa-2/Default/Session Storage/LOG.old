@@ -1,0 +1,5 @@
+2026/12/26-05:41:51.218 80bc Recovering log #9
+2026/12/26-05:41:51.219 80bc Level-0 table #11: started
+2026/12/26-05:41:51.239 80bc Level-0 table #11: 487 bytes OK
+2026/12/26-05:41:51.303 80bc Delete type=0 #9
+2026/12/26-05:41:51.303 80bc Delete type=3 #7

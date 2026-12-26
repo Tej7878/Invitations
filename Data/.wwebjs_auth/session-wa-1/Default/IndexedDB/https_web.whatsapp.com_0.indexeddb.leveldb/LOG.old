@@ -1,0 +1,46 @@
+2026/12/26-05:41:49.129 9894 Recovering log #1055
+2026/12/26-05:41:49.143 9894 Level-0 table #1070: started
+2026/12/26-05:41:49.153 9894 Level-0 table #1070: 62054 bytes OK
+2026/12/26-05:41:49.174 9894 Delete type=0 #1055
+2026/12/26-05:41:49.174 9894 Delete type=3 #1034
+2026/12/26-05:41:50.656 ad7c Moved #1070 to level-1 62054 bytes OK: files[ 0 2 23 0 0 0 0 ]
+2026/12/26-05:41:50.667 ad7c Compacting 1@1 + 9@2 files
+2026/12/26-05:41:50.948 ad7c Generated table #1072@1: 53189 keys, 2198848 bytes
+2026/12/26-05:41:51.331 ad7c Generated table #1073@1: 48692 keys, 2237101 bytes
+2026/12/26-05:41:51.568 ad7c Generated table #1074@1: 32669 keys, 2190075 bytes
+2026/12/26-05:41:51.678 ad7c Generated table #1075@1: 1558 keys, 2141339 bytes
+2026/12/26-05:41:51.819 ad7c Generated table #1076@1: 2005 keys, 2160297 bytes
+2026/12/26-05:41:51.966 ad7c Generated table #1077@1: 2280 keys, 2149946 bytes
+2026/12/26-05:41:52.123 ad7c Generated table #1078@1: 11797 keys, 2173348 bytes
+2026/12/26-05:41:52.410 ad7c Generated table #1079@1: 26909 keys, 2269109 bytes
+2026/12/26-05:41:52.584 ad7c Generated table #1080@1: 24154 keys, 2121665 bytes
+2026/12/26-05:41:52.584 ad7c Compacted 1@1 + 9@2 files => 19641728 bytes
+2026/12/26-05:41:52.585 ad7c compacted to: files[ 0 1 23 0 0 0 0 ]
+2026/12/26-05:41:52.587 ad7c Delete type=2 #1059
+2026/12/26-05:41:52.587 ad7c Delete type=2 #1060
+2026/12/26-05:41:52.587 ad7c Delete type=2 #1061
+2026/12/26-05:41:52.587 ad7c Delete type=2 #1062
+2026/12/26-05:41:52.587 ad7c Delete type=2 #1063
+2026/12/26-05:41:52.587 ad7c Delete type=2 #1064
+2026/12/26-05:41:52.587 ad7c Delete type=2 #1065
+2026/12/26-05:41:52.588 ad7c Delete type=2 #1066
+2026/12/26-05:41:52.589 ad7c Delete type=2 #1067
+2026/12/26-05:41:52.589 ad7c Delete type=2 #1070
+2026/12/26-05:41:53.092 ad7c Compacting 1@1 + 7@2 files
+2026/12/26-05:41:53.231 ad7c Generated table #1081@1: 87252 keys, 2233088 bytes
+2026/12/26-05:41:53.354 ad7c Generated table #1082@1: 108231 keys, 2260815 bytes
+2026/12/26-05:41:53.559 ad7c Generated table #1083@1: 107074 keys, 2259600 bytes
+2026/12/26-05:41:53.697 ad7c Generated table #1084@1: 106191 keys, 2256878 bytes
+2026/12/26-05:41:53.952 ad7c Generated table #1085@1: 107535 keys, 2259651 bytes
+2026/12/26-05:41:54.174 ad7c Generated table #1086@1: 106559 keys, 2257745 bytes
+2026/12/26-05:41:54.310 ad7c Generated table #1087@1: 49000 keys, 2037451 bytes
+2026/12/26-05:41:54.310 ad7c Compacted 1@1 + 7@2 files => 15565228 bytes
+2026/12/26-05:41:54.311 ad7c compacted to: files[ 0 0 23 0 0 0 0 ]
+2026/12/26-05:41:54.311 ad7c Delete type=2 #1048
+2026/12/26-05:41:54.312 ad7c Delete type=2 #1049
+2026/12/26-05:41:54.312 ad7c Delete type=2 #1050
+2026/12/26-05:41:54.312 ad7c Delete type=2 #1051
+2026/12/26-05:41:54.312 ad7c Delete type=2 #1052
+2026/12/26-05:41:54.312 ad7c Delete type=2 #1053
+2026/12/26-05:41:54.312 ad7c Delete type=2 #1054
+2026/12/26-05:41:54.312 ad7c Delete type=2 #1058
