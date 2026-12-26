@@ -31,6 +31,10 @@ function enqueueWrite(fn) {
 }
 
 app.use((req, res, next) => {
+  res.setHeader('Access-Control-Allow-Origin', '*')
+  res.setHeader('Access-Control-Allow-Methods', 'GET, POST, DELETE, OPTIONS')
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type')
+  if (req.method === 'OPTIONS') return res.sendStatus(204)
   res.setHeader('Cache-Control', 'no-store')
   res.setHeader('X-Content-Type-Options', 'nosniff')
   next()
@@ -236,7 +240,8 @@ if (fs.existsSync(distDir)) {
 }
 
 const port = Number(process.env.PORT || 3000)
-app.listen(port, '127.0.0.1', () => {
+const host = process.env.PORT ? '0.0.0.0' : '127.0.0.1'
+app.listen(port, host, () => {
   const url = `http://127.0.0.1:${port}`
   console.log(`Invitation Manager running at ${url}`)
   if (!process.env.NO_OPEN && fs.existsSync(distDir)) {

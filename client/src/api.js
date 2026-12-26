@@ -1,3 +1,5 @@
+const API_BASE = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '')
+
 export async function apiText(path, body) {
   const headers =
     typeof body === 'string'
@@ -5,7 +7,7 @@ export async function apiText(path, body) {
       : body instanceof Uint8Array
         ? { 'Content-Type': 'application/pdf' }
         : undefined
-  const res = await fetch(`/api/${path}`, {
+  const res = await fetch(`${API_BASE}/api/${path}`, {
     method: body === undefined ? 'GET' : 'POST',
     headers,
     body
@@ -15,7 +17,7 @@ export async function apiText(path, body) {
 }
 
 export async function apiJson(path, body) {
-  const res = await fetch(`/api/${path}`, {
+  const res = await fetch(`${API_BASE}/api/${path}`, {
     method: body === undefined ? 'GET' : 'POST',
     headers: body !== undefined ? { 'Content-Type': 'application/json' } : undefined,
     body: body !== undefined ? JSON.stringify(body) : undefined
@@ -29,7 +31,7 @@ export async function apiJson(path, body) {
 }
 
 export async function fetchFileBytes(file) {
-  let res = await fetch(`/api/files/${encodeURIComponent(file)}`)
+  let res = await fetch(`${API_BASE}/api/files/${encodeURIComponent(file)}`)
   const ct = res.headers.get('content-type') || ''
   if ((!res.ok || ct.includes('text/html')) && /^sample\d+\.pdf$/.test(file)) {
     res = await fetch(`/${encodeURIComponent(file)}`)
@@ -40,7 +42,7 @@ export async function fetchFileBytes(file) {
 
 export async function uploadBatchPdf(folder, filename, bytes) {
   const res = await fetch(
-    `/api/batch/${encodeURIComponent(folder)}/pdf?filename=${encodeURIComponent(filename)}`,
+    `${API_BASE}/api/batch/${encodeURIComponent(folder)}/pdf?filename=${encodeURIComponent(filename)}`,
     {
       method: 'POST',
       headers: {

@@ -60,8 +60,7 @@ export default function App() {
         } catch {
           setState(initialState())
         }
-        setSaveStatus('Browser mode (no backend)')
-        setError('Node.js backend is not connected on this host. Guest edits & PDF previews work in browser storage; run "npm run dev" locally for Output_Invites & WhatsApp sending.')
+        setSaveStatus('Browser mode')
       })
     apiJson('batches')
       .then(list => {
