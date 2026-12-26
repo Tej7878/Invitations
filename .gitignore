@@ -1,0 +1,7 @@
+node_modules/
+client/node_modules/
+client/dist/
+Data/.wwebjs_auth/
+Output_Invites/
+.DS_Store
+*.log
