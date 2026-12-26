@@ -21,11 +21,19 @@ export async function apiJson(path, body) {
     body: body !== undefined ? JSON.stringify(body) : undefined
   })
   if (!res.ok) throw new Error(await res.text())
+  const ct = res.headers.get('content-type') || ''
+  if (!ct.includes('application/json')) {
+    throw new Error('Backend server is not connected')
+  }
   return res.json()
 }
 
 export async function fetchFileBytes(file) {
-  const res = await fetch(`/api/files/${encodeURIComponent(file)}`)
+  let res = await fetch(`/api/files/${encodeURIComponent(file)}`)
+  const ct = res.headers.get('content-type') || ''
+  if ((!res.ok || ct.includes('text/html')) && /^sample\d+\.pdf$/.test(file)) {
+    res = await fetch(`/${encodeURIComponent(file)}`)
+  }
   if (!res.ok) throw new Error(await res.text())
   return new Uint8Array(await res.arrayBuffer())
 }

@@ -47,11 +47,22 @@ export default function App() {
   const saveQueue = useRef(Promise.resolve())
   const pendingCount = useRef(0)
   const failedRef = useRef(false)
+  const standaloneRef = useRef(false)
 
   useEffect(() => {
     apiJson('state')
       .then(data => setState(data || initialState()))
-      .catch(err => setError(err.message))
+      .catch(() => {
+        standaloneRef.current = true
+        try {
+          const cached = localStorage.getItem('wedding_state_fallback')
+          setState(cached ? JSON.parse(cached) : initialState())
+        } catch {
+          setState(initialState())
+        }
+        setSaveStatus('Browser mode (no backend)')
+        setError('Node.js backend is not connected on this host. Guest edits & PDF previews work in browser storage; run "npm run dev" locally for Output_Invites & WhatsApp sending.')
+      })
     apiJson('batches')
       .then(list => {
         if (list?.length) setSelectedBatch(list[0].folder)
@@ -91,6 +102,11 @@ export default function App() {
 
   function persistState(nextState) {
     setState(nextState)
+    if (standaloneRef.current) {
+      localStorage.setItem('wedding_state_fallback', JSON.stringify(nextState))
+      setSaveStatus('Saved in browser')
+      return
+    }
     setSaveStatus('Saving…')
     pendingCount.current++
     saveQueue.current = saveQueue.current.then(async () => {
